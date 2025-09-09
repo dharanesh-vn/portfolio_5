@@ -1,0 +1,41 @@
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background-color: #1D2D44;
+color: #F0F4F8;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Darker shadow */
+animation: slideDown 0.5s ease-in-out;
+}
+.navbar-logo a {
+color: #FFFFFF;
+text-decoration: none;
+font-size: 1.5rem;
+font-weight: bold;
+}
+.navbar-links {
+list-style: none;
+display: flex;
+gap: 1.5rem;
+}
+.navbar-links a {
+color: #F0F4F8;
+text-decoration: none;
+font-size: 1rem;
+transition: color 0.3s;
+}
+.navbar-links a:hover {
+color: #3E92CC;
+}
+@keyframes slideDown {
+from {
+transform: translateY(-100%);
+}
+to {
+transform: translateY(0);
+}
+}

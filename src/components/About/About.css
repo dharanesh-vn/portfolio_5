@@ -1,0 +1,35 @@
+.about {
+  padding: 4rem 2rem;
+  background-color: #131E2F; /* Dark background */
+}
+
+.about h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #F0F4F8; /* Light text */
+}
+
+.about-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #1D2D44; /* Dark card */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  line-height: 1.6;
+  color: #F0F4F8; /* Light text */
+  animation: slideUp 0.5s ease-in-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

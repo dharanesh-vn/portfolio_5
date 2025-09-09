@@ -1,0 +1,36 @@
+.skills {
+  padding: 4rem 2rem;
+  background-color: #131E2F; /* Dark background */
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #F0F4F8; /* Light text */
+}
+
+.skills-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.skill-card {
+  background-color: #3E92CC;
+  color: white;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.skill-card:hover {
+  background-color: #5aa6e0; /* Lighter blue on hover */
+  transform: scale(1.05);
+}

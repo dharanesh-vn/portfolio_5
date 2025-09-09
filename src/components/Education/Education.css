@@ -1,0 +1,58 @@
+.education {
+  padding: 4rem 2rem;
+  background-color: #131E2F; /* Dark background */
+}
+
+.education h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #F0F4F8; /* Light text */
+}
+
+.education-container {
+  display: flex;
+  flex-direction: column; /* Changed for better spacing */
+  align-items: center; /* Center cards */
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.education-card {
+  background-color: #1D2D44; /* Dark card */
+  padding: 2rem;
+  border-radius: 10px;
+  border-left: 5px solid #3E92CC;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 80%; /* Adjusted width */
+  max-width: 800px;
+  animation: zoomIn 0.5s ease-in-out;
+  color: #F0F4F8; /* Light text */
+}
+
+.education-card h3 {
+  font-size: 1.5rem;
+  color: #3E92CC;
+}
+
+.education-card h4 {
+  font-size: 1.2rem;
+  color: #FFFFFF; /* Brighter for titles */
+}
+
+.education-period {
+  color: #a9b4c2; /* Lighter grey for dates */
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

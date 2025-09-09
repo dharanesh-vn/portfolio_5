@@ -1,0 +1,38 @@
+.projects {
+  padding: 4rem 2rem;
+  background-color: #131E2F; /* Dark background */
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #F0F4F8; /* Light text */
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #1D2D44; /* Dark card */
+  color: #F0F4F8; /* Light text */
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 45%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.project-card h3 {
+  color: #3E92CC;
+  margin-top: 0;
+}
